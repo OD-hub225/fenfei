@@ -6,16 +6,16 @@
 window.FF_CONFIG = {
   storeName: 'fanfei',
 
-  /* Contact details (shown in the footer, contact page and order page).
-     whatsapp: international format, digits only, no "+" (e.g. 249912345678). */
   /* New orders: the customer's WhatsApp opens with a full order receipt addressed to this
      person and number (international format, digits only, no "+"). */
-  orderWhatsapp: '24912743344',
+  orderWhatsapp: '249912743344',
   ownerName: 'Tarig Alnaeem',
 
+  /* Contact details (shown in the footer, contact page and order page).
+     whatsapp: international format, digits only, no "+" (e.g. 249912345678). */
   contact: {
-    phone: '+249 12743344',
-    whatsapp: '24912743344',
+    phone: '+249 912 743 344',
+    whatsapp: '249912743344',
     email: 'support@fanfei.sd',
     address: { en: 'Khartoum, Sudan', ar: 'الخرطوم، السودان' },
     hours: { en: 'Every day, 8:00 AM – 10:00 PM', ar: 'يومياً من 8:00 صباحاً حتى 10:00 مساءً' }
